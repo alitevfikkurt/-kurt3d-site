@@ -1,6 +1,23 @@
 <!doctype html>
 <html lang="tr">
 <head>
+<!-- Google Ads: WhatsApp ve telefon tıklamaları dönüşüm sayılır -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18570019774"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18570019774');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var h = (a.getAttribute('href') || '').toLowerCase(), l = null;
+    if (h.indexOf('wa.me/') !== -1 || h.indexOf('api.whatsapp.com') !== -1 || h.indexOf('whatsapp://') === 0) l = 'x7yPCMeh-r8dEL6H8JZF';
+    else if (h.indexOf('tel:') === 0) l = 'c52ACNTF9b8dEL6H8JZF';
+    if (l) gtag('event', 'conversion', { 'send_to': 'AW-18570019774/' + l, 'value': 1.0, 'currency': 'TRY' });
+  }, true);
+</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Google Ads etiketi buraya eklenecek -->
@@ -164,7 +181,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       <a class="link" href="/gezinti/">3D gezinti</a>
       <a class="link" href="/seramik/">Seramik</a>
       <a class="link" href="#surec">Süreç</a>
-      <a class="btn btn-primary" href="https://ig.me/m/atkurt3d" target="_blank" rel="noopener" data-cta="header">Fiyat sor</a>
+      <a class="btn btn-primary" href="https://wa.me/905464650149?text=Merhaba%2C%20kurt3d.com.tr%20%C3%BCzerinden%20yaz%C4%B1yorum.%20Projem%20i%C3%A7in%203D%20g%C3%B6rselle%C5%9Ftirme%20fiyat%C4%B1%20almak%20istiyorum." target="_blank" rel="noopener" data-cta="header">WhatsApp</a>
     </nav>
   </div>
 </header>
@@ -177,11 +194,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
         <h1>Projenizi inşaat bitmeden <em>gösterin.</em></h1>
         <p class="lead">Mimari planınızdan dış cephe ve iç mekân görselleri, drone animasyonu ve 3D kat planı. Satış ofisiniz, ilanlarınız ve sosyal medyanız için.</p>
         <div class="cta">
-          <a class="btn btn-primary" href="https://ig.me/m/atkurt3d" target="_blank" rel="noopener" data-cta="hero">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.3A8.5 8.5 0 1 1 21 12z"/></svg>
-            Instagram'dan mesaj gönder
-          </a>
-          <a class="btn btn-ghost" href="#calismalar">Çalışmaları gör</a>
+          <a class="btn btn-primary" href="https://wa.me/905464650149?text=Merhaba%2C%20kurt3d.com.tr%20%C3%BCzerinden%20yaz%C4%B1yorum.%20Projem%20i%C3%A7in%203D%20g%C3%B6rselle%C5%9Ftirme%20fiyat%C4%B1%20almak%20istiyorum." target="_blank" rel="noopener" data-cta="hero">WhatsApp'tan yaz</a>
+          <a class="btn btn-ghost" href="tel:+905464650149" data-cta="hero-tel">Ara: 0546 465 01 49</a>
+          <a class="btn btn-ghost" href="https://ig.me/m/atkurt3d" target="_blank" rel="noopener" data-cta="hero-ig">Instagram'dan yaz</a>
+          
         </div>
         <p class="note">DWG · DXF · PDF · el çizimi fotoğrafı kabul edilir</p>
       </div>
@@ -259,7 +275,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
             <li>İsterseniz yatay sürümle birlikte paket</li>
           </ul>
           <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px">
-            <a class="btn btn-primary" href="https://ig.me/m/atkurt3d" target="_blank" rel="noopener" data-cta="dikey">Projem için fiyat sor</a>
+            <a class="btn btn-primary" href="https://wa.me/905464650149?text=Merhaba%2C%20kurt3d.com.tr%20%C3%BCzerinden%20yaz%C4%B1yorum.%20Projem%20i%C3%A7in%203D%20g%C3%B6rselle%C5%9Ftirme%20fiyat%C4%B1%20almak%20istiyorum." target="_blank" rel="noopener" data-cta="dikey">Projem için fiyat sor</a>
           </div>
         </div>
       </div>
@@ -379,10 +395,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
         <div class="main">
           <p class="label">İletişim</p>
           <h2>Planınızı gönderin, fiyatı yazayım.</h2>
-          <p class="muted">Instagram'dan mesaj atmanız yeterli. Mesaja projenin kaç blok ve kaç kat olduğunu, ne kadar görsel istediğinizi yazarsanız daha hızlı dönerim.</p>
+          <p class="muted">WhatsApp'tan ya da Instagram'dan mesaj atmanız yeterli. Mesaja projenin kaç blok ve kaç kat olduğunu, ne kadar görsel istediğinizi yazarsanız daha hızlı dönerim.</p>
           <div class="cta">
-            <a class="btn btn-primary" href="https://ig.me/m/atkurt3d" target="_blank" rel="noopener" data-cta="contact">Instagram'dan mesaj gönder</a>
-            <a class="btn btn-ghost" href="https://www.instagram.com/atkurt3d/" target="_blank" rel="noopener">Profili gör</a>
+            <a class="btn btn-primary" href="https://wa.me/905464650149?text=Merhaba%2C%20kurt3d.com.tr%20%C3%BCzerinden%20yaz%C4%B1yorum.%20Projem%20i%C3%A7in%203D%20g%C3%B6rselle%C5%9Ftirme%20fiyat%C4%B1%20almak%20istiyorum." target="_blank" rel="noopener" data-cta="contact">WhatsApp'tan yaz</a>
+            <a class="btn btn-ghost" href="tel:+905464650149" data-cta="contact-tel">Ara: 0546 465 01 49</a>
+            <a class="btn btn-ghost" href="https://ig.me/m/atkurt3d" target="_blank" rel="noopener" data-cta="contact-ig">Instagram'dan mesaj gönder</a>
           </div>
         </div>
         <div class="cells" aria-label="Proje künyesi">
@@ -406,6 +423,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   </div>
 </footer>
 
-<div class="mbar"><a class="btn btn-primary" href="https://ig.me/m/atkurt3d" target="_blank" rel="noopener" data-cta="mobile-bar">Fiyat sor · Instagram'dan yaz</a></div>
+<div class="mbar"><a class="btn btn-primary" href="https://wa.me/905464650149?text=Merhaba%2C%20kurt3d.com.tr%20%C3%BCzerinden%20yaz%C4%B1yorum.%20Projem%20i%C3%A7in%203D%20g%C3%B6rselle%C5%9Ftirme%20fiyat%C4%B1%20almak%20istiyorum." target="_blank" rel="noopener" data-cta="mobile-bar">Fiyat sor · WhatsApp'tan yaz</a></div>
 </body>
 </html>

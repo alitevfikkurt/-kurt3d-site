@@ -1,6 +1,23 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+<!-- Google Ads: WhatsApp ve telefon tıklamaları dönüşüm sayılır -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18570019774"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18570019774');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var h = (a.getAttribute('href') || '').toLowerCase(), l = null;
+    if (h.indexOf('wa.me/') !== -1 || h.indexOf('api.whatsapp.com') !== -1 || h.indexOf('whatsapp://') === 0) l = 'x7yPCMeh-r8dEL6H8JZF';
+    else if (h.indexOf('tel:') === 0) l = 'c52ACNTF9b8dEL6H8JZF';
+    if (l) gtag('event', 'conversion', { 'send_to': 'AW-18570019774/' + l, 'value': 1.0, 'currency': 'TRY' });
+  }, true);
+</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gezilebilir 3D Apartman · Kurt 3D Görselleştirme</title>
