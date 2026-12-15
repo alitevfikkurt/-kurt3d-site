@@ -106,8 +106,8 @@ section.block{padding-block:64px;border-top:1px solid var(--line)}
 .gal figure{margin:0;display:grid;gap:8px;min-width:0}
 .gal img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:var(--line)}
 .gal figcaption{font:400 .8rem/1.3 var(--f-mono);color:var(--muted)}
-.g-wide{grid-column:span 3}.g-third{grid-column:span 2}
-@media (max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.g-wide{grid-column:span 2}.g-third{grid-column:span 1}}
+.g-wide{grid-column:span 3}.g-third{grid-column:span 2}.g-full{grid-column:1/-1}.g-full img{aspect-ratio:16/9}
+@media (max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.g-full{grid-column:span 2}.g-wide{grid-column:span 2}.g-third{grid-column:span 1}}
 .tour{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:36px;align-items:center;margin-top:48px}
 .tour ul{margin:16px 0 0;padding-left:1.1em;display:grid;gap:6px}
 .tour-v{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
@@ -255,6 +255,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
         <p class="muted">Aşağıdaki görsellerin tamamı plandan modellenip Blender ile hazırlandı.</p>
       </div>
       <div class="gal">
+        <figure class="g-full"><img src="media/salon-fotogercekci.jpg" alt="Fotogerçekçi salon: ahşap lamelli TV duvarı, yemek alanı, tül perdelerden süzülüp halıya düşen gün ışığı" loading="lazy"><figcaption>İç mekân · fotogerçekçi salon · gün ışığı</figcaption></figure>
         <figure class="g-wide"><img src="media/apartman-gunduz.jpg" alt="7 katlı konut binası, sokak seviyesinden gündüz görünümü" loading="lazy"><figcaption>Dış cephe · sokak açısı · gündüz</figcaption></figure>
         <figure class="g-wide"><img src="media/apartman-aksam.jpg" alt="Aynı binanın akşam ışıklarıyla kuş bakışı görünümü" loading="lazy"><figcaption>Dış cephe · kuş bakışı · akşam</figcaption></figure>
         <figure class="g-third"><img src="media/salon.jpg" alt="Açık plan salon ve yemek alanı" loading="lazy"><figcaption>İç mekân · salon</figcaption></figure>
@@ -262,6 +263,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
         <figure class="g-third"><img src="media/yatak-odasi.jpg" alt="Ebeveyn yatak odası" loading="lazy"><figcaption>İç mekân · yatak odası</figcaption></figure>
         <figure class="g-wide"><img src="media/banyo.jpg" alt="Duşakabinli banyo" loading="lazy"><figcaption>İç mekân · banyo</figcaption></figure>
         <figure class="g-wide"><img src="media/kesit-plan.jpg" alt="Çatısı kaldırılmış 3D kat planı, dairenin tüm odaları yukarıdan" loading="lazy"><figcaption>3D kat planı · kesit görünüm</figcaption></figure>
+      </div>
+
+      <div class="tour">
+        <div class="frame">
+          <video src="media/salon-fotogercekci.mp4" poster="media/salon-fotogercekci-poster.jpg" controls muted loop playsinline preload="none" aria-label="Fotogerçekçi salon: yavaş kayan kamera ile kısa iç mekân videosu"></video>
+        </div>
+        <div>
+          <p class="label">Fotogerçekçi iç mekân · 7 sn</p>
+          <h3 style="font-size:1.6rem;margin-top:10px">Fotoğraf kalitesinde, hareketli</h3>
+          <p class="muted" style="margin-top:12px">Gerçek gün ışığı, tül perdeden süzülen gölgeler, kumaş ve ahşap dokusu. Her kare yüksek kalitede ayrı ayrı render edildi; ilan ve sosyal medya için kısa, akıcı bir sahne.</p>
+        </div>
       </div>
 
       <div class="tour">
